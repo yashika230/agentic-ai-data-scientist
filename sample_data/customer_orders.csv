@@ -1,0 +1,12 @@
+Customer ID,Order Date,Region,Units,Unit Price,Status
+C001,2026-01-03,North,4,19.99,Complete
+C002,2026-01-04,South,2,29.99,Complete
+C003,2026-01-05,East,,15.50,Pending
+C004,2026-01-06,West,8,12.25,Complete
+C005,2026-01-07,North,1,99.00,Cancelled
+C006,2026-01-08,South,3,,Complete
+C007,2026-01-09,East,5,22.40,Complete
+C008,2026-01-10,West,200,18.00,Complete
+C009,2026-01-11,North,2,31.50,Pending
+C010,2026-01-12,South,7,14.75,Complete
+C010,2026-01-12,South,7,14.75,Complete
